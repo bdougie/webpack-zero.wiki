@@ -1,29 +1,4 @@
-Webpack from scratch
-alt-title: Wickity wickity Webpack
-
-audience: webpack newbs
-
-Outline:
-What is webpack?
-
-- Basic concepts of webpack
-
-Tutorial 
-
-- setup webpack build
-- add babel
-- add react
-- talk code splitting
-
-Moved this section to the build tool shoutout to avoid repeating the same info I put there and in the +Understanding the "why" of build tools  post
-How is webpack different from the others others?
-
-- bundling
-- no scripting (focused on one thing and does it great)
-
-
-← article starts here →
-Webpack is build tool for modern web applications. When webpack bundles your application, it recursively builds a dependency graph that includes every module your application needs. From this graph it then packages all of those modules into one or more bundles.
+Webpack is a build tool for modern web applications. When webpack bundles your application, it recursively builds a dependency graph that includes every module your application needs. From this graph it then packages all of those modules into one or more bundles.
 
 This concept of module bundling is not unique to webpack, but its approach has help it take the spot as the most popular build tool for bundling your application. Part of this is to due to the React community adopting webpack pretty early on and creating more awareness around the idea of bundling Singe Page Apps into static assets. 
 
